@@ -1,0 +1,4 @@
+name = "trending-api"
+main = "src/worker.js"
+compatibility_date = "2025-06-01"
+# Secrets: wrangler secret put LASTFM_API_KEY (same for SPOTIFY_CLIENT_ID / SPOTIFY_CLIENT_SECRET)
